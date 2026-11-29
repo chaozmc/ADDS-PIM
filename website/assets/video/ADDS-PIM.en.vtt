@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.429
+Your administrators may need elevated
+privileges for just one hour.
+
+00:00:05.256 --> 00:00:08.358
+So why give them those
+privileges 24 hours a day?
+
+00:00:09.100 --> 00:00:13.186
+Permanent group memberships create
+unnecessary security exposure.
+
+00:00:13.875 --> 00:00:16.209
+Even when administrators aren't working,
+
+00:00:16.616 --> 00:00:19.491
+those privileges remain
+available to attackers.
+
+00:00:20.333 --> 00:00:22.738
+Meet ADDS-PIM,
+
+00:00:23.626 --> 00:00:26.402
+just-in-time privileged
+identity management
+
+00:00:26.912 --> 00:00:28.121
+built specifically
+
+00:00:28.390 --> 00:00:30.842
+for Active Directory Domain Services.
+
+00:00:31.667 --> 00:00:35.984
+Administrators request access through
+a simple self-service interface.
+
+00:00:36.603 --> 00:00:38.133
+Select an authorized group,
+
+00:00:38.781 --> 00:00:40.054
+define the duration,
+
+00:00:40.545 --> 00:00:41.594
+provide a reason,
+
+00:00:42.079 --> 00:00:43.645
+and submit the request.
+
+00:00:44.633 --> 00:00:48.589
+Define security policies for each
+requestable group separately.
+
+00:00:49.246 --> 00:00:51.539
+Require additional authentication,
+
+00:00:51.827 --> 00:00:52.502
+approval,
+
+00:00:52.942 --> 00:00:53.654
+or both.
+
+00:00:54.588 --> 00:00:56.727
+With FIDO2 and passkeys,
+
+00:00:57.005 --> 00:00:59.253
+phishing-resistant authentication
+
+00:00:59.520 --> 00:01:01.386
+is just one touch away.
+
+00:01:02.400 --> 00:01:03.563
+Once authorized,
+
+00:01:03.879 --> 00:01:07.311
+the PIM application creates
+a temporary group membership,
+
+00:01:07.781 --> 00:01:09.607
+directly in Active Directory,
+
+00:01:10.140 --> 00:01:13.568
+utilizing its native
+time-to-live functionality.
+
+00:01:14.333 --> 00:01:16.464
+When the requested time expires,
+
+00:01:16.904 --> 00:01:20.436
+Active Directory automatically
+removes the group membership
+
+00:01:20.771 --> 00:01:23.237
+and expires the used Kerberos token.
+
+00:01:23.975 --> 00:01:25.278
+No cleanup scripts.
+
+00:01:25.875 --> 00:01:27.298
+No manual removal.
+
+00:01:27.932 --> 00:01:29.808
+No forgotten group memberships.
+
+00:01:30.767 --> 00:01:32.595
+Know who requested access,
+
+00:01:32.970 --> 00:01:33.389
+when,
+
+00:01:33.981 --> 00:01:34.504
+why,
+
+00:01:34.873 --> 00:01:35.940
+and for how long.
+
+00:01:36.855 --> 00:01:39.945
+Configurable policies
+and detailed audit trails.
+
+00:01:40.576 --> 00:01:43.944
+Fully on-premises without
+cloud dependencies.
+
+00:01:44.933 --> 00:01:46.840
+Reduce permanent privileges
+
+00:01:47.375 --> 00:01:48.815
+Stay in control
+
+00:01:49.539 --> 00:01:52.094
+ADDS-PIM
+
+00:01:52.928 --> 00:01:53.754
+Privileges
+
+00:01:54.006 --> 00:01:55.035
+just when needed,
+
+00:01:55.493 --> 00:01:56.644
+not forever.

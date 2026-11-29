@@ -625,3 +625,52 @@ h3 {
     transition: none !important;
   }
 }
+
+
+/* Product explainer video */
+
+.product-video {
+  background: var(--surface);
+  scroll-margin-top: 72px;
+}
+
+.video-heading {
+  margin-inline: auto;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.video-card {
+  max-width: 1050px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--navy);
+  box-shadow: var(--shadow);
+}
+
+.video-card video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--navy);
+}
+
+.video-card figcaption {
+  padding: .85rem 1rem;
+  color: #bdcad6;
+  font-size: .84rem;
+  text-align: center;
+}
+
+@media (max-width: 680px) {
+  .product-video {
+    scroll-margin-top: 62px;
+  }
+
+  .video-heading {
+    margin-bottom: 1.5rem;
+  }
+}

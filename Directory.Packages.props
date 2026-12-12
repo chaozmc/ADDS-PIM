@@ -1,0 +1,38 @@
+<Project>
+  <!--
+    Central Package Management: every NuGet package version for the whole solution is defined here, exactly once.
+    Project files reference packages without a Version attribute. Do not add Version/VersionOverride in a .csproj;
+    change the version here instead, so all projects stay aligned (avoids NU1605 downgrade errors).
+    Transitive pinning lets a vulnerable transitive dependency be lifted by adding a PackageVersion entry here.
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+
+  <!-- .NET runtime / ASP.NET / EF Core: keep on the 10.0.x LTS line together. -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Http" Version="10.0.16" />
+    <PackageVersion Include="System.Diagnostics.EventLog" Version="10.0.16" />
+    <PackageVersion Include="System.DirectoryServices.Protocols" Version="10.0.16" />
+  </ItemGroup>
+
+  <!-- Third-party libraries. -->
+  <ItemGroup>
+    <PackageVersion Include="Fido2" Version="4.3.3" />
+    <PackageVersion Include="MailKit" Version="4.18.2" />
+    <PackageVersion Include="QRCoder" Version="1.9.0" />
+  </ItemGroup>
+
+  <!-- Test tooling. -->
+  <ItemGroup>
+    <PackageVersion Include="coverlet.collector" Version="10.1.1" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageVersion Include="xunit" Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
+  </ItemGroup>
+</Project>

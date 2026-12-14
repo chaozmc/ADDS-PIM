@@ -18,7 +18,7 @@
     <PackageVersion Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.16" />
     <PackageVersion Include="Microsoft.Extensions.Http" Version="10.0.16" />
     <PackageVersion Include="System.Diagnostics.EventLog" Version="10.0.16" />
-    <PackageVersion Include="System.DirectoryServices.Protocols" Version="10.0.16" />
+    <PackageVersion Include="System.DirectoryServices.Protocols" Version="11.0.1" />
   </ItemGroup>
 
   <!-- Third-party libraries. -->
